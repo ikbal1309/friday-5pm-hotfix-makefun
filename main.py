@@ -1,6 +1,6 @@
 from pathlib import Path
 
-COMMIT_MESSAGE = 'hotfix(checkout): restore payments broken by Friday 4:58pm "cleanup"'
+COMMIT_MESSAGE = "Restore prod checkout broken by Friday 4:58pm migration"
 
 
 def main() -> None:
